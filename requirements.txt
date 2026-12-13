@@ -1,0 +1,7 @@
+# onnxruntime 精简版依赖 —— 不装 torch/ultralytics，镜像显著瘦身
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+onnxruntime==1.20.1
+PyYAML==6.0.2
+flask==3.1.2
+PyPlcnextRsc==0.1.14
